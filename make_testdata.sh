@@ -340,4 +340,49 @@ mk "07_noTemplate/OnlyTemplateName.js" \
 mk "07_noTemplate/OnlyCategory.js" \
   "// @category Examples"
 
+# ---------------------------------------------------------------- 08 help files
+mk "08_helpFiles/H01_MissingHelp.js" \
+  "// @template H01_MissingHelp" \
+  "// @templateName H01 no HTML help file"
+
+mk "08_helpFiles/H02_UpperCaseHelp.js" \
+  "// @template H02_UpperCaseHelp" \
+  "// @templateName H02 HTML file name in upper case"
+
+# ---------------------------------------------------------------- HTML help files
+# Every JS file gets an HTML file with the same base name in the same folder, except:
+#   08_helpFiles/H01_MissingHelp.js   -> no HTML file
+#   08_helpFiles/H02_UpperCaseHelp.js -> H02_UPPERCASEHELP.html (base name in upper case)
+
+html_escape() { sed -e 's/&/\&amp;/g' -e 's/</\&lt;/g' -e 's/>/\&gt;/g'; }
+
+write_help() {
+  local js="$1" html="$2"
+  local name rel
+  name="$(basename "$js" | html_escape)"
+  rel="$(printf '%s' "${js#./}" | html_escape)"
+  {
+    printf '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+    printf '<title>%s</title>\n</head>\n<body>\n' "$name"
+    printf '<h1>%s</h1>\n' "$name"
+    printf '<p>Test help file for <code>%s</code>. The script only writes "Hello World" to the console; the file tests the annotations below.</p>\n' "$rel"
+    printf '<h2>Annotations</h2>\n<pre>\n'
+    { grep -E '^[[:space:]]*(//|/\*|\*)' "$js" || true; } | html_escape
+    printf '</pre>\n</body>\n</html>\n'
+  } > "$html"
+}
+
+find . -type f -iname '*.js' -print0 | while IFS= read -r -d '' js; do
+  case "$js" in
+    ./08_helpFiles/H01_MissingHelp.js) continue ;;
+  esac
+  dir="$(dirname "$js")"
+  base="$(basename "$js")"
+  base="${base%.*}"
+  if [ "$js" = "./08_helpFiles/H02_UpperCaseHelp.js" ]; then
+    base="${base^^}"
+  fi
+  write_help "$js" "$dir/$base.html"
+done
+
 echo "done"

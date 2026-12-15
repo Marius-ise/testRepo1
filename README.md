@@ -1,6 +1,7 @@
 # jsTestData – JS template test files (XONE-12593)
 
 Every file has the same script body (`console.log('Hello World');`); only the annotations differ.
+Every JS file has an HTML help file with the same base name in the same folder (title = JS file name, body = the file's annotations), except the two cases in `08_helpFiles`.
 For XONE-12593 every file must be synchronized 1:1. The expected display values below are for the later display logic.
 
 **Name rule:** `@templateName.<GPA language>` → `@templateName` (default, English) → `@templateName.en` → first `@templateName.*` in the file → value of `@template`.
@@ -102,3 +103,14 @@ Also useful: put this folder into a second repository too, so every id exists in
 | helperLibrary.js | not a template |
 | OnlyTemplateName.js | not a template (no `@template`) |
 | OnlyCategory.js | not a template |
+
+## 08_helpFiles – HTML help
+
+**Rule:** the HTML file is in the same folder with the same base name, compared case-insensitively.
+
+| File | HTML file | Expected |
+|---|---|---|
+| H01_MissingHelp.js | none | template is shown without help |
+| H02_UpperCaseHelp.js | H02_UPPERCASEHELP.html | help is found (case-insensitive) |
+| 06_folders/UPPERCASE.JS | UPPERCASE.html | help is found (extension `.JS` vs `.html`) |
+| 05_duplicates/sameFileName/folderA + folderB | one `Hello.html` in each folder | each `Hello.js` gets the help from its own folder |
