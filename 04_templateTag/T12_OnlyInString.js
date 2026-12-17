@@ -1,3 +1,3 @@
-// A helper file without a real @template tag.
-const text = '// @template T12_OnlyInString';
+// A helper file without a real @templateId tag.
+const text = '// @templateId T12_OnlyInString';
 console.log('Hello World', text);

@@ -1,4 +1,4 @@
-// @template N06_FrIt
+// @templateId N06_FrIt
 // @templateName.fr N06 Français
 // @templateName.it N06 Italiano
 

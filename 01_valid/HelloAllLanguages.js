@@ -1,4 +1,4 @@
-// @template HelloAllLanguages
+// @templateId HelloAllLanguages
 // @templateName Hello (default)
 // @templateName.en Hello (en)
 // @templateName.de Hallo (de)

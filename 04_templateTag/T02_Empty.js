@@ -1,4 +1,4 @@
-// @template
-// @templateName T02 @template empty
+// @templateId
+// @templateName T02 @templateId empty
 
 console.log('Hello World');

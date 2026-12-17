@@ -1,4 +1,4 @@
-// @templateName T01 @template missing
+// @templateName T01 @templateId missing
 // @category Examples
 
 console.log('Hello World');

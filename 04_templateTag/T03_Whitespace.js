@@ -1,4 +1,4 @@
-// @template    
-// @templateName T03 @template whitespace only
+// @templateId    
+// @templateName T03 @templateId whitespace only
 
 console.log('Hello World');

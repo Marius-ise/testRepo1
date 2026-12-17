@@ -1,4 +1,4 @@
-// @template C02_DefaultAndDe
+// @templateId C02_DefaultAndDe
 // @templateName C02 category default and de
 // @category Energy
 // @category.de Energie

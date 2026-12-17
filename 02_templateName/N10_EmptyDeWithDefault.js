@@ -1,4 +1,4 @@
-// @template N10_EmptyDeWithDefault
+// @templateId N10_EmptyDeWithDefault
 // @templateName N10 English default
 // @templateName.de
 

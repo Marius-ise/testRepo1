@@ -1,5 +1,5 @@
-// @template HelloMinimal
+// @templateId HelloMinimal
 // @templateName Hello minimal
-// Only @template and @templateName, no category.
+// Only @templateId and @templateName, no category.
 
 console.log('Hello World');

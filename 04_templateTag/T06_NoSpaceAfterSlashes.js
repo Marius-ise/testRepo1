@@ -1,4 +1,4 @@
-//@template T06_NoSpaceAfterSlashes
+//@templateId T06_NoSpaceAfterSlashes
 //@templateName T06 no space after //
 
 console.log('Hello World');

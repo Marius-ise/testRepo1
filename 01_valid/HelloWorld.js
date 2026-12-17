@@ -1,4 +1,4 @@
-// @template HelloWorld
+// @templateId HelloWorld
 // @templateName Hello World
 // @templateName.de Hallo Welt
 // @category Examples

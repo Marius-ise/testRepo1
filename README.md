@@ -4,7 +4,7 @@ Every file has the same script body (`console.log('Hello World');`); only the an
 Every JS file has an HTML help file with the same base name in the same folder (title = JS file name, body = the file's annotations), except the two cases in `08_helpFiles`.
 For XONE-12593 every file must be synchronized 1:1. The expected display values below are for the later display logic.
 
-**Name rule:** `@templateName.<GPA language>` → `@templateName` (default, English) → `@templateName.en` → first `@templateName.*` in the file → value of `@template`.
+**Name rule:** `@templateName.<GPA language>` → `@templateName` (default, English) → `@templateName.en` → first `@templateName.*` in the file → value of `@templateId`.
 **Category rule:** not decided yet. The expectations below assume the same order as for the name. **(?)** = open question.
 
 ## 01_valid – baseline
@@ -26,7 +26,7 @@ For XONE-12593 every file must be synchronized 1:1. The expected display values 
 | N05_DefaultAndEn | N05 English default | N05 English default (`.en` is never shown) |
 | N06_FrIt | N06 Français | N06 Français |
 | N07_ItFr | N07 Italiano | N07 Italiano (order in the file) |
-| N08_NoName | N08_NoName (`@template`) | N08_NoName (`@template`) |
+| N08_NoName | N08_NoName (`@templateId`) | N08_NoName (`@templateId`) |
 | N09_EmptyDefault | N09 Deutsch | (?) empty default → next step → N09 Deutsch |
 | N10_EmptyDeWithDefault | (?) N10 English default | N10 English default |
 | N11_DuplicateDefault | (?) first or second | (?) first or second |
@@ -56,19 +56,19 @@ For XONE-12593 every file must be synchronized 1:1. The expected display values 
 
 | File | Case | Expected |
 |---|---|---|
-| T01_Missing | no `@template` | not a template (logged, skipped) |
-| T02_Empty | `// @template` | not a template |
-| T03_Whitespace | `@template` followed by spaces only | not a template |
-| T04_Twice | two `@template` lines | (?) first, last or invalid |
+| T01_Missing | no `@templateId` | not a template (logged, skipped) |
+| T02_Empty | `// @templateId` | not a template |
+| T03_Whitespace | `@templateId` followed by spaces only | not a template |
+| T04_Twice | two `@templateId` lines | (?) first, last or invalid |
 | T05_UpperCase | `@Template` | (?) case-sensitive tag? |
-| T06_NoSpaceAfterSlashes | `//@template` | (?) |
+| T06_NoSpaceAfterSlashes | `//@templateId` | (?) |
 | T07_TabSeparator | tabs instead of spaces | (?) |
 | T08_SpecialCharsInId | spaces, dots, umlauts, brackets in the id | (?) allowed characters in the id |
 | T09_TrailingWhitespace | spaces after the id | id is trimmed: `T09_TrailingWhitespace` |
 | T10_BlockComment | annotations in `/* */` | (?) |
 | T11_NotAtTop | annotations after code | (?) header only, or anywhere in the file |
-| T12_OnlyInString | `@template` only inside a string | not a template |
-| T13_InFreeText | `@template` in the middle of a sentence | not a template; `@templateName` is ignored as well |
+| T12_OnlyInString | `@templateId` only inside a string | not a template |
+| T13_InFreeText | `@templateId` in the middle of a sentence | not a template; `@templateName` is ignored as well |
 
 ## 05_duplicates
 
@@ -101,7 +101,7 @@ Also useful: put this folder into a second repository too, so every id exists in
 | File | Expected |
 |---|---|
 | helperLibrary.js | not a template |
-| OnlyTemplateName.js | not a template (no `@template`) |
+| OnlyTemplateName.js | not a template (no `@templateId`) |
 | OnlyCategory.js | not a template |
 
 ## 08_helpFiles – HTML help

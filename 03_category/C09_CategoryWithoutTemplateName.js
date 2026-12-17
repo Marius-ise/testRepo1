@@ -1,4 +1,4 @@
-// @template C09_CategoryWithoutTemplateName
+// @templateId C09_CategoryWithoutTemplateName
 // @category Examples
 // @category.de Beispiele
 

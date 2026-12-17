@@ -1,5 +1,5 @@
-// @template T04_First
-// @template T04_Second
-// @templateName T04 @template twice
+// @templateId T04_First
+// @templateId T04_Second
+// @templateName T04 @templateId twice
 
 console.log('Hello World');

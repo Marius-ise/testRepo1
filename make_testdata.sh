@@ -17,7 +17,7 @@ mk() {
 
 # ---------------------------------------------------------------- 01 valid baseline
 mk "01_valid/HelloWorld.js" \
-  "// @template HelloWorld" \
+  "// @templateId HelloWorld" \
   "// @templateName Hello World" \
   "// @templateName.de Hallo Welt" \
   "// @category Examples" \
@@ -25,12 +25,12 @@ mk "01_valid/HelloWorld.js" \
   "// Prints Hello World to the console."
 
 mk "01_valid/HelloMinimal.js" \
-  "// @template HelloMinimal" \
+  "// @templateId HelloMinimal" \
   "// @templateName Hello minimal" \
-  "// Only @template and @templateName, no category."
+  "// Only @templateId and @templateName, no category."
 
 mk "01_valid/HelloAllLanguages.js" \
-  "// @template HelloAllLanguages" \
+  "// @templateId HelloAllLanguages" \
   "// @templateName Hello (default)" \
   "// @templateName.en Hello (en)" \
   "// @templateName.de Hallo (de)" \
@@ -43,185 +43,185 @@ mk "01_valid/HelloAllLanguages.js" \
 
 # ---------------------------------------------------------------- 02 templateName resolution
 mk "02_templateName/N01_DefaultAndDe.js" \
-  "// @template N01_DefaultAndDe" \
+  "// @templateId N01_DefaultAndDe" \
   "// @templateName N01 English default" \
   "// @templateName.de N01 Deutsch"
 
 mk "02_templateName/N02_DefaultOnly.js" \
-  "// @template N02_DefaultOnly" \
+  "// @templateId N02_DefaultOnly" \
   "// @templateName N02 English default"
 
 mk "02_templateName/N03_DeOnly.js" \
-  "// @template N03_DeOnly" \
+  "// @templateId N03_DeOnly" \
   "// @templateName.de N03 Deutsch"
 
 mk "02_templateName/N04_EnAndDe.js" \
-  "// @template N04_EnAndDe" \
+  "// @templateId N04_EnAndDe" \
   "// @templateName.en N04 English (en)" \
   "// @templateName.de N04 Deutsch"
 
 mk "02_templateName/N05_DefaultAndEn.js" \
-  "// @template N05_DefaultAndEn" \
+  "// @templateId N05_DefaultAndEn" \
   "// @templateName N05 English default" \
   "// @templateName.en N05 English (en) - never shown"
 
 mk "02_templateName/N06_FrIt.js" \
-  "// @template N06_FrIt" \
+  "// @templateId N06_FrIt" \
   "// @templateName.fr N06 Français" \
   "// @templateName.it N06 Italiano"
 
 mk "02_templateName/N07_ItFr.js" \
-  "// @template N07_ItFr" \
+  "// @templateId N07_ItFr" \
   "// @templateName.it N07 Italiano" \
   "// @templateName.fr N07 Français"
 
 mk "02_templateName/N08_NoName.js" \
-  "// @template N08_NoName" \
-  "// No @templateName at all: the @template value is shown."
+  "// @templateId N08_NoName" \
+  "// No @templateName at all: the @templateId value is shown."
 
 mk "02_templateName/N09_EmptyDefault.js" \
-  "// @template N09_EmptyDefault" \
+  "// @templateId N09_EmptyDefault" \
   "// @templateName" \
   "// @templateName.de N09 Deutsch"
 
 mk "02_templateName/N10_EmptyDeWithDefault.js" \
-  "// @template N10_EmptyDeWithDefault" \
+  "// @templateId N10_EmptyDeWithDefault" \
   "// @templateName N10 English default" \
   "// @templateName.de"
 
 mk "02_templateName/N11_DuplicateDefault.js" \
-  "// @template N11_DuplicateDefault" \
+  "// @templateId N11_DuplicateDefault" \
   "// @templateName N11 first default" \
   "// @templateName N11 second default"
 
 mk "02_templateName/N12_SuffixCaseAndRegion.js" \
-  "// @template N12_SuffixCaseAndRegion" \
+  "// @templateId N12_SuffixCaseAndRegion" \
   "// @templateName.DE N12 Deutsch (.DE)" \
   "// @templateName.de-DE N12 Deutsch (.de-DE)"
 
 mk "02_templateName/N13_UnknownSuffix.js" \
-  "// @template N13_UnknownSuffix" \
+  "// @templateId N13_UnknownSuffix" \
   "// @templateName.xx N13 unknown language"
 
 mk "02_templateName/N14_SpecialCharacters.js" \
-  "// @template N14_SpecialCharacters" \
+  "// @templateId N14_SpecialCharacters" \
   "// @templateName N14 <b>Bold</b> & \"quotes\" 'single' 😀" \
   "// @templateName.de N14 Wärme & Kälte – Größe ß äöüÄÖÜ"
 
 mk "02_templateName/N15_VeryLongName.js" \
-  "// @template N15_VeryLongName" \
+  "// @templateId N15_VeryLongName" \
   "// @templateName N15 This is a very long template name that is meant to test how the library and tooltips behave when the name does not fit into the available space at all and keeps going on and on"
 
 mk "02_templateName/N16_GermanTextWithoutSuffix.js" \
-  "// @template N16_GermanTextWithoutSuffix" \
+  "// @templateId N16_GermanTextWithoutSuffix" \
   "// @templateName N16 Deutscher Text ohne Suffix" \
   "// @templateName.en N16 English text with .en suffix" \
   "// Same mistake as SungrowControl.js: the German text is treated as English default."
 
 # ---------------------------------------------------------------- 03 category
 mk "03_category/C01_NoCategory.js" \
-  "// @template C01_NoCategory" \
+  "// @templateId C01_NoCategory" \
   "// @templateName C01 no category"
 
 mk "03_category/C02_DefaultAndDe.js" \
-  "// @template C02_DefaultAndDe" \
+  "// @templateId C02_DefaultAndDe" \
   "// @templateName C02 category default and de" \
   "// @category Energy" \
   "// @category.de Energie"
 
 mk "03_category/C03_DeOnly.js" \
-  "// @template C03_DeOnly" \
+  "// @templateId C03_DeOnly" \
   "// @templateName C03 category de only" \
   "// @category.de Energie"
 
 mk "03_category/C04_EnAndDeWithoutDefault.js" \
-  "// @template C04_EnAndDeWithoutDefault" \
+  "// @templateId C04_EnAndDeWithoutDefault" \
   "// @templateName C04 category en and de" \
   "// @category.en Energy" \
   "// @category.de Energie"
 
 mk "03_category/C05_Nested.js" \
-  "// @template C05_Nested" \
+  "// @templateId C05_Nested" \
   "// @templateName C05 nested category" \
   "// @category Energy/Photovoltaics" \
   "// @category.de Energie/Photovoltaik"
 
 mk "03_category/C06_SameCategoryDifferentCase.js" \
-  "// @template C06_SameCategoryDifferentCase" \
+  "// @templateId C06_SameCategoryDifferentCase" \
   "// @templateName C06 category in lower case" \
   "// @category energy" \
   "// @category.de energie"
 
 mk "03_category/C07_EmptyCategory.js" \
-  "// @template C07_EmptyCategory" \
+  "// @templateId C07_EmptyCategory" \
   "// @templateName C07 empty category" \
   "// @category"
 
 mk "03_category/C08_TwoCategories.js" \
-  "// @template C08_TwoCategories" \
+  "// @templateId C08_TwoCategories" \
   "// @templateName C08 two category lines" \
   "// @category Energy" \
   "// @category Heating"
 
 mk "03_category/C09_CategoryWithoutTemplateName.js" \
-  "// @template C09_CategoryWithoutTemplateName" \
+  "// @templateId C09_CategoryWithoutTemplateName" \
   "// @category Examples" \
   "// @category.de Beispiele"
 
 mk "03_category/C10_FrOnly.js" \
-  "// @template C10_FrOnly" \
+  "// @templateId C10_FrOnly" \
   "// @templateName C10 category fr only" \
   "// @category.fr Énergie"
 
 mk "03_category/C11_SpecialCharacters.js" \
-  "// @template C11_SpecialCharacters" \
+  "// @templateId C11_SpecialCharacters" \
   "// @templateName C11 special characters in category" \
   "// @category Heating & Cooling <HVAC>" \
   "// @category.de Wärme & Kälte"
 
-# ---------------------------------------------------------------- 04 @template tag
+# ---------------------------------------------------------------- 04 @templateId tag
 mk "04_templateTag/T01_Missing.js" \
-  "// @templateName T01 @template missing" \
+  "// @templateName T01 @templateId missing" \
   "// @category Examples"
 
 mk "04_templateTag/T02_Empty.js" \
-  "// @template" \
-  "// @templateName T02 @template empty"
+  "// @templateId" \
+  "// @templateName T02 @templateId empty"
 
 mk "04_templateTag/T03_Whitespace.js" \
-  "// @template    " \
-  "// @templateName T03 @template whitespace only"
+  "// @templateId    " \
+  "// @templateName T03 @templateId whitespace only"
 
 mk "04_templateTag/T04_Twice.js" \
-  "// @template T04_First" \
-  "// @template T04_Second" \
-  "// @templateName T04 @template twice"
+  "// @templateId T04_First" \
+  "// @templateId T04_Second" \
+  "// @templateName T04 @templateId twice"
 
 mk "04_templateTag/T05_UpperCase.js" \
   "// @Template T05_UpperCase" \
   "// @templateName T05 @Template with capital T"
 
 mk "04_templateTag/T06_NoSpaceAfterSlashes.js" \
-  "//@template T06_NoSpaceAfterSlashes" \
+  "//@templateId T06_NoSpaceAfterSlashes" \
   "//@templateName T06 no space after //"
 
 mk "04_templateTag/T07_TabSeparator.js" \
-  "//	@template	T07_TabSeparator" \
+  "//	@templateId	T07_TabSeparator" \
   "//	@templateName	T07 tabs instead of spaces"
 
 mk "04_templateTag/T08_SpecialCharsInId.js" \
-  "// @template My.Template-08_Ä ö (special)" \
+  "// @templateId My.Template-08_Ä ö (special)" \
   "// @templateName T08 special characters and spaces in the id"
 
 mk "04_templateTag/T09_TrailingWhitespace.js" \
-  "// @template T09_TrailingWhitespace   " \
+  "// @templateId T09_TrailingWhitespace   " \
   "// @templateName T09 trailing spaces after the id   "
 
 # Block comment instead of line comments
 mkdir -p 04_templateTag
 cat > "04_templateTag/T10_BlockComment.js" <<'EOF'
 /*
- * @template T10_BlockComment
+ * @templateId T10_BlockComment
  * @templateName T10 annotations in a block comment
  * @category Examples
  */
@@ -234,95 +234,95 @@ cat > "04_templateTag/T11_NotAtTop.js" <<'EOF'
 'use strict';
 console.log('Hello World');
 
-// @template T11_NotAtTop
+// @templateId T11_NotAtTop
 // @templateName T11 annotations after code
 EOF
 
-# @template only inside a string, not in a comment
+# @templateId only inside a string, not in a comment
 cat > "04_templateTag/T12_OnlyInString.js" <<'EOF'
-// A helper file without a real @template tag.
-const text = '// @template T12_OnlyInString';
+// A helper file without a real @templateId tag.
+const text = '// @templateId T12_OnlyInString';
 console.log('Hello World', text);
 EOF
 
-# @template appears in the middle of a free-text comment line
+# @templateId appears in the middle of a free-text comment line
 mk "04_templateTag/T13_InFreeText.js" \
-  "// This file mentions @template T13_InFreeText in the middle of a sentence." \
-  "// @templateName T13 @template not at the start of the comment"
+  "// This file mentions @templateId T13_InFreeText in the middle of a sentence." \
+  "// @templateName T13 @templateId not at the start of the comment"
 
 # ---------------------------------------------------------------- 05 duplicates
 mk "05_duplicates/sameFileName/folderA/Hello.js" \
-  "// @template D01_SameFileNameA" \
+  "// @templateId D01_SameFileNameA" \
   "// @templateName D01 same file name (folder A)"
 
 mk "05_duplicates/sameFileName/folderB/Hello.js" \
-  "// @template D01_SameFileNameB" \
+  "// @templateId D01_SameFileNameB" \
   "// @templateName D01 same file name (folder B)"
 
 mk "05_duplicates/sameTemplateId/First.js" \
-  "// @template D02_DuplicateId" \
+  "// @templateId D02_DuplicateId" \
   "// @templateName D02 duplicate id (First.js)"
 
 mk "05_duplicates/sameTemplateId/Second.js" \
-  "// @template D02_DuplicateId" \
+  "// @templateId D02_DuplicateId" \
   "// @templateName D02 duplicate id (Second.js)"
 
 mk "05_duplicates/sameTemplateIdOtherFolder/deep/Third.js" \
-  "// @template D02_DuplicateId" \
+  "// @templateId D02_DuplicateId" \
   "// @templateName D02 duplicate id (deep/Third.js)"
 
 mk "05_duplicates/sameTemplateName/One.js" \
-  "// @template D03_SameNameOne" \
+  "// @templateId D03_SameNameOne" \
   "// @templateName D03 same display name"
 
 mk "05_duplicates/sameTemplateName/Two.js" \
-  "// @template D03_SameNameTwo" \
+  "// @templateId D03_SameNameTwo" \
   "// @templateName D03 same display name"
 
 mk "05_duplicates/idDifferentCase/Lower.js" \
-  "// @template d04_caseid" \
+  "// @templateId d04_caseid" \
   "// @templateName D04 id in lower case"
 
 mk "05_duplicates/idDifferentCase/Upper.js" \
-  "// @template D04_CASEID" \
+  "// @templateId D04_CASEID" \
   "// @templateName D04 id in upper case"
 
 mk "05_duplicates/sameIdAsValid/HelloWorldCopy.js" \
-  "// @template HelloWorld" \
+  "// @templateId HelloWorld" \
   "// @templateName Hello World (copy with the id of 01_valid/HelloWorld.js)"
 
 mk "05_duplicates/fileNameEqualsOtherId/HelloMinimal.js" \
-  "// @template D05_NotHelloMinimal" \
+  "// @templateId D05_NotHelloMinimal" \
   "// @templateName D05 file name equals the id of another template"
 
 # ---------------------------------------------------------------- 06 folder structure
 mk "06_folders/level1/level2/level3/level4/level5/level6/Deep.js" \
-  "// @template F01_Deep" \
+  "// @templateId F01_Deep" \
   "// @templateName F01 six folder levels deep"
 
 mk "06_folders/folder with spaces/Script With Spaces.js" \
-  "// @template F02_Spaces" \
+  "// @templateId F02_Spaces" \
   "// @templateName F02 spaces in folder and file name"
 
 mk "06_folders/Wärme & Kälte/Heizung_Größe.js" \
-  "// @template F03_Umlauts" \
+  "// @templateId F03_Umlauts" \
   "// @templateName F03 umlauts and & in the path" \
   "// @templateName.de F03 Umlaute und & im Pfad"
 
 mk "06_folders/.hidden/Hidden.js" \
-  "// @template F04_HiddenFolder" \
+  "// @templateId F04_HiddenFolder" \
   "// @templateName F04 in a folder starting with a dot"
 
 mk "06_folders/node_modules/some-lib/index.js" \
-  "// @template F05_InNodeModules" \
+  "// @templateId F05_InNodeModules" \
   "// @templateName F05 template inside node_modules"
 
 mk "06_folders/Template.Name.With.Dots.js" \
-  "// @template F06_Dots" \
+  "// @templateId F06_Dots" \
   "// @templateName F06 dots in the file name"
 
 mk "06_folders/UPPERCASE.JS" \
-  "// @template F07_UpperCaseExtension" \
+  "// @templateId F07_UpperCaseExtension" \
   "// @templateName F07 file extension .JS in upper case"
 
 # ---------------------------------------------------------------- 07 non-template files
@@ -335,18 +335,18 @@ function hello() {
 EOF
 
 mk "07_noTemplate/OnlyTemplateName.js" \
-  "// @templateName Only a name, no @template"
+  "// @templateName Only a name, no @templateId"
 
 mk "07_noTemplate/OnlyCategory.js" \
   "// @category Examples"
 
 # ---------------------------------------------------------------- 08 help files
 mk "08_helpFiles/H01_MissingHelp.js" \
-  "// @template H01_MissingHelp" \
+  "// @templateId H01_MissingHelp" \
   "// @templateName H01 no HTML help file"
 
 mk "08_helpFiles/H02_UpperCaseHelp.js" \
-  "// @template H02_UpperCaseHelp" \
+  "// @templateId H02_UpperCaseHelp" \
   "// @templateName H02 HTML file name in upper case"
 
 # ---------------------------------------------------------------- HTML help files
