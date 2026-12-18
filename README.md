@@ -14,6 +14,9 @@ For XONE-12593 every file must be synchronized 1:1. The expected display values 
 | HelloWorld.js | Hallo Welt / Beispiele | Hello World / Examples |
 | HelloMinimal.js | Hello minimal / no category | Hello minimal / no category |
 | HelloAllLanguages.js | Hallo (de) / Beispiele (de) | Hello (default) / Examples (default) |
+| FullHeader.js | Vollständiger Kopf / Beispiele | Full header / Examples |
+
+`FullHeader.js` uses every annotation (`@author Test Author`, `@version 1.2.3`, a description of two lines): the info shows author, version, the whole description and the help link; the tool tip is shortened to 100 characters with "…".
 
 ## 02_templateName – name resolution
 

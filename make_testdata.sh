@@ -41,6 +41,17 @@ mk "01_valid/HelloAllLanguages.js" \
   "// @category.de Beispiele (de)" \
   "// @category.fr Exemples (fr)"
 
+mk "01_valid/FullHeader.js" \
+  "// @templateId FullHeader" \
+  "// @templateName Full header" \
+  "// @templateName.de Vollständiger Kopf" \
+  "// @category Examples" \
+  "// @category.de Beispiele" \
+  "// @author Test Author" \
+  "// @version 1.2.3" \
+  "// Uses every annotation of a template: id, name, category, author, version and this description." \
+  "// The description has a second line and is longer than the 100 characters of the tool tip in the library, so the tool tip ends with an ellipsis."
+
 # ---------------------------------------------------------------- 02 templateName resolution
 mk "02_templateName/N01_DefaultAndDe.js" \
   "// @templateId N01_DefaultAndDe" \
