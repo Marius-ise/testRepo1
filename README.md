@@ -117,3 +117,17 @@ Also useful: put this folder into a second repository too, so every id exists in
 | H02_UpperCaseHelp.js | H02_UPPERCASEHELP.html | help is found (case-insensitive) |
 | 06_folders/UPPERCASE.JS | UPPERCASE.html | help is found (extension `.JS` vs `.html`) |
 | 05_duplicates/sameFileName/folderA + folderB | one `Hello.html` in each folder | each `Hello.js` gets the help from its own folder |
+
+## 09_ports – ports of the JavaScript node
+
+| File | GPA German | GPA English |
+|---|---|---|
+| ThresholdSwitch.js | Schwellwertschalter mit Ports / Beispiele | Threshold switch with ports / Examples |
+
+Unlike the other files, `ThresholdSwitch.js` is a real script with `@inputs`, `@params` and `@outputs` (XONE-12726). Dropped on a logic page, the JavaScript node is named like the template and has:
+
+- inputs `value` (number, 0) and `enable` (bool, true)
+- parameters `threshold` (number, 20) and `hysteresis` (number, 1)
+- outputs `above` (bool), `difference` (number) and `state` (string)
+
+The port annotations are not part of the description in the library. Check also that the node keeps its ports after saving and loading the project, and that undo removes the node.
